@@ -1,0 +1,969 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ห้องเรียนชีวะ — ติวชีวะ ม.ปลาย ตัวต่อตัว / กลุ่มเล็ก</title>
+  <meta name="description" content="ติวชีวะ ม.4–6 ตัวต่อตัวและกลุ่มเล็ก เน้นความเข้าใจเชิงระบบ ไม่ใช่การท่องจำ พร้อมสรุปและโจทย์แนวข้อสอบจริงทุกสัปดาห์" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Thai:wght@400;600;700&family=Noto+Sans+Thai:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== BOTANICAL FIXED BACKGROUND ===== -->
+  <div class="botanical-bg" aria-hidden="true">
+    <svg class="botanical-svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+
+      <!-- ── WATERCOLOR BLOBS ── -->
+      <ellipse cx="100"  cy="130"  rx="220" ry="160" fill="rgba(143,163,130,0.11)" transform="rotate(-18 100 130)"/>
+      <ellipse cx="1360" cy="220"  rx="200" ry="140" fill="rgba(189,149,57,0.08)"  transform="rotate(14 1360 220)"/>
+      <ellipse cx="160"  cy="810"  rx="260" ry="160" fill="rgba(189,120,75,0.09)"  transform="rotate(8 160 810)"/>
+      <ellipse cx="1300" cy="820"  rx="210" ry="140" fill="rgba(143,163,130,0.10)" transform="rotate(-10 1300 820)"/>
+      <ellipse cx="720"  cy="460"  rx="320" ry="200" fill="rgba(244,235,215,0.14)" transform="rotate(4 720 460)"/>
+      <!-- extra mid blobs -->
+      <ellipse cx="320"  cy="440"  rx="180" ry="110" fill="rgba(143,163,130,0.07)" transform="rotate(20 320 440)"/>
+      <ellipse cx="1180" cy="520"  rx="170" ry="115" fill="rgba(189,149,57,0.06)"  transform="rotate(-15 1180 520)"/>
+
+      <!-- ── SPECKLES top-left ── -->
+      <circle cx="85"  cy="70"  r="2.5" fill="rgba(28,26,20,0.24)"/>
+      <circle cx="108" cy="88"  r="1.8" fill="rgba(28,26,20,0.20)"/>
+      <circle cx="70"  cy="108" r="2.0" fill="rgba(28,26,20,0.17)"/>
+      <circle cx="138" cy="65"  r="1.5" fill="rgba(28,26,20,0.21)"/>
+      <circle cx="58"  cy="128" r="2.2" fill="rgba(28,26,20,0.14)"/>
+      <circle cx="128" cy="118" r="1.4" fill="rgba(28,26,20,0.17)"/>
+
+      <!-- ── SPECKLES bottom-right ── -->
+      <circle cx="1360" cy="760" r="2.3" fill="rgba(28,26,20,0.22)"/>
+      <circle cx="1385" cy="780" r="1.6" fill="rgba(28,26,20,0.17)"/>
+      <circle cx="1348" cy="795" r="2.0" fill="rgba(28,26,20,0.14)"/>
+      <circle cx="1400" cy="770" r="1.5" fill="rgba(28,26,20,0.19)"/>
+      <circle cx="1370" cy="810" r="1.8" fill="rgba(28,26,20,0.15)"/>
+
+      <!-- ── SPECKLES mid-left ── -->
+      <circle cx="48"  cy="430" r="2.0" fill="rgba(28,26,20,0.16)"/>
+      <circle cx="62"  cy="448" r="1.5" fill="rgba(28,26,20,0.13)"/>
+      <circle cx="36"  cy="460" r="1.8" fill="rgba(28,26,20,0.11)"/>
+
+      <!-- ── SPECKLES mid-right ── -->
+      <circle cx="1400" cy="400" r="2.0" fill="rgba(28,26,20,0.16)"/>
+      <circle cx="1415" cy="418" r="1.5" fill="rgba(28,26,20,0.13)"/>
+      <circle cx="1388" cy="432" r="1.8" fill="rgba(28,26,20,0.11)"/>
+
+      <!-- ══════════════════════════════════════
+           CORNER LEAVES
+      ══════════════════════════════════════ -->
+
+      <!-- TOP-LEFT: large filled tropical leaf -->
+      <g transform="translate(20, -20) rotate(-12)">
+        <path d="M55,15 C75,55 95,115 78,175 C68,205 48,225 38,245 C33,235 28,215 33,185 C18,155 8,115 28,75 Z" fill="rgba(90,120,90,0.20)"/>
+        <path d="M55,15 L38,245" stroke="rgba(70,105,70,0.28)" stroke-width="1.5" fill="none"/>
+        <path d="M54,55  C34,50  14,60  9,75"   stroke="rgba(70,105,70,0.22)" stroke-width="1" fill="none"/>
+        <path d="M52,85  C30,78  11,91  7,108"  stroke="rgba(70,105,70,0.22)" stroke-width="1" fill="none"/>
+        <path d="M50,115 C28,108 10,124 8,140"  stroke="rgba(70,105,70,0.22)" stroke-width="1" fill="none"/>
+        <path d="M47,145 C28,138 15,154 13,170" stroke="rgba(70,105,70,0.20)" stroke-width="1" fill="none"/>
+        <path d="M44,175 C27,168 17,183 16,197" stroke="rgba(70,105,70,0.17)" stroke-width="1" fill="none"/>
+      </g>
+
+      <!-- TOP-LEFT: outline fern -->
+      <g transform="translate(185, 10) rotate(8)">
+        <path d="M0,0 C4,28 7,68 4,108 C2,128 -1,148 -3,168" stroke="rgba(55,88,55,0.26)" stroke-width="1.2" fill="none"/>
+        <path d="M0,18  C-14,12 -27,18 -31,28"  stroke="rgba(55,88,55,0.20)" stroke-width="1" fill="none"/>
+        <path d="M1,38  C-17,30 -33,38 -37,50"  stroke="rgba(55,88,55,0.20)" stroke-width="1" fill="none"/>
+        <path d="M2,58  C-19,50 -37,60 -41,74"  stroke="rgba(55,88,55,0.20)" stroke-width="1" fill="none"/>
+        <path d="M2,78  C-19,70 -35,78 -39,91"  stroke="rgba(55,88,55,0.18)" stroke-width="1" fill="none"/>
+        <path d="M1,98  C-17,90 -31,98 -34,110" stroke="rgba(55,88,55,0.16)" stroke-width="1" fill="none"/>
+        <path d="M-1,118 C-15,110 -27,116 -29,128" stroke="rgba(55,88,55,0.14)" stroke-width="1" fill="none"/>
+      </g>
+
+      <!-- TOP-LEFT corner: tiny gold stem -->
+      <g transform="translate(310, 40) rotate(18) scale(0.7)">
+        <path d="M0,0 C3,22 2,50 0,70" stroke="rgba(189,149,57,0.28)" stroke-width="1.2" fill="none"/>
+        <path d="M0,18 C-10,13 -17,16 -19,25" stroke="rgba(189,149,57,0.22)" stroke-width="1" fill="none"/>
+        <path d="M0,38 C-11,32 -18,36 -20,46" stroke="rgba(189,149,57,0.20)" stroke-width="1" fill="none"/>
+      </g>
+
+      <!-- TOP-RIGHT: gold outline leaf -->
+      <g transform="translate(1390, 20) rotate(18) scale(0.95)">
+        <path d="M0,0 C18,38 28,96 14,154 C7,178 -5,198 -9,213" stroke="rgba(189,149,57,0.32)" stroke-width="1.3" fill="none"/>
+        <path d="M0,28  C20,22  36,30  40,43"  stroke="rgba(189,149,57,0.25)" stroke-width="1" fill="none"/>
+        <path d="M2,52  C24,46  42,56  46,69"  stroke="rgba(189,149,57,0.25)" stroke-width="1" fill="none"/>
+        <path d="M3,76  C26,70  44,80  46,93"  stroke="rgba(189,149,57,0.22)" stroke-width="1" fill="none"/>
+        <path d="M4,100 C26,94  42,103 42,116" stroke="rgba(189,149,57,0.20)" stroke-width="1" fill="none"/>
+        <path d="M3,124 C23,118 36,127 36,139" stroke="rgba(189,149,57,0.17)" stroke-width="1" fill="none"/>
+      </g>
+
+      <!-- TOP-RIGHT: filled monstera -->
+      <g transform="translate(1240, 50) rotate(-22) scale(0.80)">
+        <path d="M0,0 C38,8 78,48 68,98 C58,138 18,158 0,178 C-14,158 -28,128 -18,98 C-38,68 -28,18 0,0 Z" fill="rgba(90,120,90,0.16)"/>
+        <path d="M0,0 L0,178" stroke="rgba(70,105,70,0.22)" stroke-width="1.2" fill="none"/>
+        <path d="M0,48  C28,42 48,50 50,62"  stroke="rgba(70,105,70,0.18)" stroke-width="0.9" fill="none"/>
+        <path d="M0,88  C26,82 42,90 42,102" stroke="rgba(70,105,70,0.16)" stroke-width="0.9" fill="none"/>
+        <path d="M0,118 C20,113 32,120 32,130" stroke="rgba(70,105,70,0.14)" stroke-width="0.9" fill="none"/>
+      </g>
+
+      <!-- MID-LEFT: outline leaf cluster -->
+      <g transform="translate(-10, 430) rotate(-8) scale(0.85)">
+        <path d="M0,0 C5,28 4,65 0,90" stroke="rgba(55,88,55,0.24)" stroke-width="1.2" fill="none"/>
+        <path d="M0,20 C-13,14 -22,18 -24,28" stroke="rgba(55,88,55,0.20)" stroke-width="1" fill="none"/>
+        <path d="M0,42 C-15,36 -24,40 -26,50" stroke="rgba(55,88,55,0.20)" stroke-width="1" fill="none"/>
+        <path d="M0,62 C-13,56 -21,60 -22,70" stroke="rgba(55,88,55,0.18)" stroke-width="1" fill="none"/>
+        <!-- small filled leaf -->
+        <path d="M0,30 C18,22 30,28 30,42 C28,52 14,54 0,50 Z" fill="rgba(90,120,90,0.14)"/>
+      </g>
+
+      <!-- MID-RIGHT: outline oval leaf -->
+      <g transform="translate(1450, 440) rotate(-38) scale(0.8)">
+        <ellipse cx="0" cy="0" rx="20" ry="60" stroke="rgba(55,88,55,0.22)" stroke-width="1.2" fill="none"/>
+        <line x1="0" y1="-60" x2="0" y2="60" stroke="rgba(55,88,55,0.18)" stroke-width="1" stroke-dasharray="3 3"/>
+      </g>
+
+      <!-- MID-RIGHT: small gold stems -->
+      <g transform="translate(1420, 300) rotate(22) scale(0.65)">
+        <path d="M0,0 C3,20 2,46 0,65" stroke="rgba(189,149,57,0.26)" stroke-width="1.2" fill="none"/>
+        <path d="M0,16 C-9,11 -16,14 -18,23" stroke="rgba(189,149,57,0.20)" stroke-width="1" fill="none"/>
+        <path d="M0,35 C-10,29 -17,33 -18,42" stroke="rgba(189,149,57,0.18)" stroke-width="1" fill="none"/>
+      </g>
+
+      <!-- BOTTOM-LEFT: drooping palm frond -->
+      <g transform="translate(-30, 780) rotate(-28)">
+        <path d="M0,0 C28,18 56,78 48,148 C43,178 28,198 18,218" stroke="rgba(55,88,55,0.28)" stroke-width="1.4" fill="none"/>
+        <path d="M0,0 C-18,18 -48,58 -52,98 C-56,118 -48,138 -38,148"  stroke="rgba(55,88,55,0.22)" stroke-width="1.2" fill="none"/>
+        <path d="M0,0 C18,28 38,78 33,128 C30,153 18,168 8,183"         stroke="rgba(55,88,55,0.20)" stroke-width="1"   fill="none"/>
+        <path d="M-8,38 C-28,28 -52,43 -55,63 C-52,73 -36,70 -18,63 Z" fill="rgba(90,120,90,0.18)"/>
+      </g>
+
+      <!-- BOTTOM-LEFT: small stem cluster -->
+      <g transform="translate(200, 855) rotate(4) scale(0.9)">
+        <path d="M0,0 C4,28 2,58 0,78" stroke="rgba(70,105,70,0.22)" stroke-width="1" fill="none"/>
+        <path d="M0,18 C-11,12 -19,16 -21,26" stroke="rgba(70,105,70,0.18)" stroke-width="0.9" fill="none"/>
+        <path d="M0,38 C-13,32 -21,36 -23,46" stroke="rgba(70,105,70,0.17)" stroke-width="0.9" fill="none"/>
+        <path d="M0,56 C-11,50 -17,54 -19,63" stroke="rgba(70,105,70,0.15)" stroke-width="0.9" fill="none"/>
+      </g>
+
+      <!-- BOTTOM-RIGHT: large filled leaf -->
+      <g transform="translate(1450, 790) rotate(22) scale(0.90)">
+        <path d="M10,0 C-18,48 -38,118 -24,182 C-14,212 5,237 14,258 C24,243 33,215 26,185 C46,152 50,88 28,38 Z" fill="rgba(90,120,90,0.18)"/>
+        <path d="M17,4 L11,260" stroke="rgba(70,105,70,0.26)" stroke-width="1.3" fill="none"/>
+        <path d="M15,48  C-4,40  -20,50  -22,63"  stroke="rgba(70,105,70,0.20)" stroke-width="1" fill="none"/>
+        <path d="M13,88  C-7,80  -24,92  -26,106" stroke="rgba(70,105,70,0.20)" stroke-width="1" fill="none"/>
+        <path d="M12,128 C-4,120 -18,130 -20,144" stroke="rgba(70,105,70,0.18)" stroke-width="1" fill="none"/>
+        <path d="M11,163 C-2,156 -13,164 -14,176" stroke="rgba(70,105,70,0.16)" stroke-width="1" fill="none"/>
+      </g>
+
+      <!-- BOTTOM-RIGHT: thin outline fern -->
+      <g transform="translate(1290, 860) rotate(-8) scale(0.75)">
+        <path d="M0,0 C3,22 2,50 0,68" stroke="rgba(55,88,55,0.22)" stroke-width="1.1" fill="none"/>
+        <path d="M0,16 C-10,10 -18,14 -19,23" stroke="rgba(55,88,55,0.18)" stroke-width="0.9" fill="none"/>
+        <path d="M0,34 C-11,28 -19,32 -20,42" stroke="rgba(55,88,55,0.16)" stroke-width="0.9" fill="none"/>
+        <path d="M0,50 C-10,44 -16,48 -17,57" stroke="rgba(55,88,55,0.14)" stroke-width="0.9" fill="none"/>
+      </g>
+
+      <!-- CENTER-BOTTOM subtle marks -->
+      <g transform="translate(700, 870) rotate(-6) scale(0.55)">
+        <path d="M0,0 C4,24 2,52 0,72" stroke="rgba(70,105,70,0.16)" stroke-width="1.1" fill="none"/>
+        <path d="M0,16 C-9,10 -16,13 -18,22" stroke="rgba(70,105,70,0.13)" stroke-width="0.9" fill="none"/>
+        <path d="M0,36 C-10,30 -18,33 -19,43" stroke="rgba(70,105,70,0.12)" stroke-width="0.9" fill="none"/>
+      </g>
+
+    </svg>
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <header id="navbar">
+    <div class="nav-wrap">
+      <a href="#" class="brand">
+        <span class="brand-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/>
+            <path d="M8 12s1.5-2 4-2 4 2 4 2" opacity=".5"/>
+            <circle cx="12" cy="10" r="1.5" fill="currentColor"/>
+          </svg>
+        </span>
+        ห้องเรียนชีวะ
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">ผู้สอน</a>
+        <a href="#courses">คอร์สเรียน</a>
+        <a href="#method">วิธีสอน</a>
+        <a href="#testimonials">รีวิว</a>
+        <a href="#resources">คลังความรู้</a>
+        <a href="#pricing">ราคา</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-right">
+        <a href="#contact" class="btn btn-primary">จองคอร์สเรียน</a>
+        <button class="hamburger" id="hamburger" aria-label="เมนู">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="hero-bg-pattern"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-text" data-aos>
+          <div class="eyebrow">ติวชีวะ ม.4–6 · A-Level · TCAS</div>
+          <h1>เข้าใจชีวะ<br><em>เหมือนเห็นภาพ</em><br>ไม่ใช่ท่องสารบัญ</h1>
+          <p class="hero-desc">ติวชีวะตัวต่อตัวและกลุ่มเล็ก โดยนักศึกษาแพทย์ที่เข้าใจวิชาชีวะเชิงลึก เน้นวาดภาพระบบให้เห็นความเชื่อมโยง พร้อมสรุปทุกบทและโจทย์แนวข้อสอบจริง</p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary btn-lg">จองเรียนทดลอง 1 ชม. ฟรี</a>
+            <a href="#courses" class="btn btn-outline btn-lg">ดูคอร์สทั้งหมด</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <strong>ม.ปลาย</strong>
+              <span>เบญจมราชรังสฤษฎิ์</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+              <strong>MBBS</strong>
+              <span>Hebei Medical Univ.</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+              <strong>ชีวะ</strong>
+              <span>เน้นเข้าใจ ไม่ท่องจำ</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" data-aos data-aos-delay="150">
+          <div class="cell-diagram-card">
+            <div class="card-label">FIG. I — Plant Cell Anatomy</div>
+            <svg viewBox="0 0 360 320" width="100%" height="auto">
+              <!-- Cell wall -->
+              <rect x="30" y="25" width="300" height="270" rx="12" fill="none" stroke="#2B4736" stroke-width="2"/>
+              <!-- Cell membrane -->
+              <rect x="42" y="37" width="276" height="246" rx="8" fill="rgba(143,163,130,0.08)" stroke="#2B4736" stroke-width="1" stroke-dasharray="4 3"/>
+              <!-- Nucleus -->
+              <ellipse cx="155" cy="155" rx="52" ry="44" fill="rgba(161,60,44,0.08)" stroke="#A13C2C" stroke-width="1.8"/>
+              <ellipse cx="155" cy="155" rx="26" ry="20" fill="rgba(161,60,44,0.15)" stroke="#A13C2C" stroke-width="1.2"/>
+              <text x="155" y="188" text-anchor="middle" font-family="IBM Plex Mono" font-size="8" fill="#A13C2C" letter-spacing="1">NUCLEUS</text>
+              <!-- Chloroplast -->
+              <ellipse cx="255" cy="120" rx="36" ry="18" fill="rgba(43,71,54,0.12)" stroke="#2B4736" stroke-width="1.5"/>
+              <ellipse cx="255" cy="120" rx="36" ry="18" fill="none" stroke="#2B4736" stroke-width="1" transform="rotate(30 255 120)" opacity="0.4"/>
+              <text x="255" y="148" text-anchor="middle" font-family="IBM Plex Mono" font-size="7" fill="#2B4736" letter-spacing="1">CHLOROPLAST</text>
+              <!-- Mitochondria -->
+              <ellipse cx="80" cy="210" rx="30" ry="16" fill="rgba(189,149,57,0.12)" stroke="#BD9539" stroke-width="1.5"/>
+              <path d="M68 210 q12-8 24 0 q-12 8-24 0" fill="none" stroke="#BD9539" stroke-width="1" opacity="0.6"/>
+              <text x="80" y="234" text-anchor="middle" font-family="IBM Plex Mono" font-size="7" fill="#BD9539" letter-spacing="0.5">MITO.</text>
+              <!-- Vacuole -->
+              <ellipse cx="260" cy="220" rx="42" ry="36" fill="rgba(143,163,130,0.1)" stroke="#8FA382" stroke-width="1.5"/>
+              <text x="260" y="225" text-anchor="middle" font-family="IBM Plex Mono" font-size="7.5" fill="#8FA382" letter-spacing="0.5">VACUOLE</text>
+              <!-- ER lines -->
+              <path d="M110 95 q20 10 10 30 q-10 20 10 30" fill="none" stroke="#2B4736" stroke-width="1" opacity="0.35"/>
+              <path d="M120 95 q20 10 10 30 q-10 20 10 30" fill="none" stroke="#2B4736" stroke-width="1" opacity="0.2"/>
+              <text x="104" y="90" font-family="IBM Plex Mono" font-size="7" fill="#5b573f" letter-spacing="0.5">ER</text>
+              <!-- Ribosome dots -->
+              <circle cx="200" cy="90" r="3" fill="#BD9539" opacity="0.7"/>
+              <circle cx="210" cy="82" r="3" fill="#BD9539" opacity="0.7"/>
+              <circle cx="220" cy="93" r="3" fill="#BD9539" opacity="0.7"/>
+              <text x="215" y="110" text-anchor="middle" font-family="IBM Plex Mono" font-size="6.5" fill="#BD9539" letter-spacing="0.5">RIBOSOME</text>
+              <!-- bottom label -->
+              <text x="180" y="312" text-anchor="middle" font-family="IBM Plex Mono" font-size="8" fill="#5b573f" letter-spacing="2" opacity="0.7">BIOLOGY · CELL STRUCTURE</text>
+            </svg>
+          </div>
+          <!-- floating badges -->
+          <div class="badge badge-1">🧬 DNA Replication</div>
+          <div class="badge badge-2">⚡ ATP Synthesis</div>
+        </div>
+      </div>
+
+      <!-- scroll indicator -->
+      <div class="scroll-hint">
+        <span>เลื่อนดูเพิ่มเติม</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </div>
+    </section>
+
+    <!-- ===== TRUST BAR ===== -->
+    <div class="trust-bar">
+      <div class="wrap trust-inner">
+        <div class="trust-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          นักศึกษาแพทย์ MBBS
+        </div>
+        <div class="trust-dot"></div>
+        <div class="trust-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          สรุปมาพร้อมทุกคาบ
+        </div>
+        <div class="trust-dot"></div>
+        <div class="trust-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          รับสอนทั้งตัวต่อตัวและกลุ่มเล็ก
+        </div>
+        <div class="trust-dot"></div>
+        <div class="trust-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          สอนออนไซต์ &amp; ออนไลน์ Zoom
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="section">
+      <div class="wrap about-grid">
+        <div class="about-photo-col" data-aos>
+          <div class="photo-frame">
+            <img src="teacher.jpg" alt="ครูแนน ผู้สอนชีวะ" class="teacher-photo" />
+            <div class="photo-badge">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              ตรวจสอบแล้ว
+            </div>
+          </div>
+          <div class="tags-wrap">
+            <span class="tag">ร.ร. เบญจมราชรังสฤษฎิ์</span>
+            <span class="tag">MBBS Hebei Medical Univ.</span>
+            <span class="tag">คณะแพทยศาสตร์</span>
+            <span class="tag">สอนออนไซต์/ออนไลน์</span>
+          </div>
+        </div>
+
+        <div class="about-text" data-aos data-aos-delay="100">
+          <div class="eyebrow">เกี่ยวกับผู้สอน</div>
+          <h2>ครูแนน<br><span class="accent">นักศึกษาแพทย์</span></h2>
+          <p>จบ ม.ปลาย จากโรงเรียนเบญจมราชรังสฤษฎิ์ จังหวัดฉะเชิงเทรา ปัจจุบันศึกษาอยู่ในระดับปริญญาตรี คณะแพทยศาสตร์ MBBS ที่ Hebei Medical University (河北医科大学) ประเทศจีน</p>
+          <p>เชื่อว่าวิชาชีวะไม่ใช่วิชาท่องจำ แต่คือวิชาที่ต้องเห็นภาพความสัมพันธ์ของระบบ ทุกคาบเรียนจะได้สรุปเนื้อหาแบบ mind map พร้อมโจทย์ท้ายคาบ และมีกลุ่มไลน์ถามนอกเวลาได้ตลอด</p>
+
+          <div class="feature-list">
+            <div class="feature-item">
+              <span class="feature-icon">📋</span>
+              <div>
+                <strong>ประเมินก่อนสอน</strong>
+                <span>วางแผนบทเรียนตามจุดอ่อนรายบุคคล</span>
+              </div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">🎨</span>
+              <div>
+                <strong>Mind Map สดทุกคาบ</strong>
+                <span>วาดสดในคาบ เอาไปทบทวนได้เลย</span>
+              </div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">💬</span>
+              <div>
+                <strong>LINE Group ตลอด 24 ชม.</strong>
+                <span>ถามได้นอกเวลาเรียน ไม่ทิ้งคำถาม</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== COURSES ===== -->
+    <section id="courses" class="section section-alt">
+      <div class="wrap">
+        <div class="section-head" data-aos>
+          <div class="eyebrow">คอร์สเรียน</div>
+          <h2>เลือกคอร์สตามระบบที่อยากเก็บ</h2>
+          <p class="section-desc">แบ่งตามหมวดเนื้อหาหลักของหลักสูตร ม.ปลาย เรียนแยกบทหรือเหมาแพ็กเต็มปีก็ได้</p>
+        </div>
+
+        <div class="courses-grid">
+          <div class="course-card" data-aos>
+            <div class="tilt-glare"></div>
+            <div class="course-no">01</div>
+            <div class="course-icon">🧬</div>
+            <h3>พันธุศาสตร์ &amp; วิวัฒนาการ</h3>
+            <p>ตั้งแต่กฎของเมนเดล พันธุศาสตร์ประชากร ไปจนถึงกลไกการเกิดสปีชีส์ใหม่</p>
+            <div class="course-meta">
+              <div class="meta-row"><span class="meta-label">ระดับ</span><span class="meta-value">ม.4–6</span></div>
+              <div class="meta-row"><span class="meta-label">รูปแบบ</span><span class="meta-value">ตัวต่อตัว / กลุ่ม 2–3 คน</span></div>
+              <div class="meta-row"><span class="meta-label">ระยะเวลา</span><span class="meta-value">8 คาบ × 1.5 ชม.</span></div>
+            </div>
+            <a href="#contact" class="btn btn-card">สนใจคอร์สนี้ →</a>
+          </div>
+
+          <div class="course-card" data-aos data-aos-delay="80">
+            <div class="tilt-glare"></div>
+            <div class="course-no">02</div>
+            <div class="course-icon">🫀</div>
+            <h3>สรีรวิทยาของมนุษย์</h3>
+            <p>ระบบหมุนเวียนเลือด ระบบประสาท ระบบต่อมไร้ท่อ เชื่อมโยงกลไกการทำงานร่วมกัน</p>
+            <div class="course-meta">
+              <div class="meta-row"><span class="meta-label">ระดับ</span><span class="meta-value">ม.4–6</span></div>
+              <div class="meta-row"><span class="meta-label">รูปแบบ</span><span class="meta-value">ตัวต่อตัว / กลุ่ม 2–3 คน</span></div>
+              <div class="meta-row"><span class="meta-label">ระยะเวลา</span><span class="meta-value">10 คาบ × 1.5 ชม.</span></div>
+            </div>
+            <a href="#contact" class="btn btn-card">สนใจคอร์สนี้ →</a>
+          </div>
+
+          <div class="course-card" data-aos data-aos-delay="160">
+            <div class="tilt-glare"></div>
+            <div class="course-no">03</div>
+            <div class="course-icon">🌿</div>
+            <h3>นิเวศวิทยา &amp; สิ่งแวดล้อม</h3>
+            <p>ห่วงโซ่อาหาร วัฏจักรสาร ประชากรและชุมชนสิ่งมีชีวิต พร้อมโจทย์คำนวณที่ออกสอบบ่อย</p>
+            <div class="course-meta">
+              <div class="meta-row"><span class="meta-label">ระดับ</span><span class="meta-value">ม.4–6</span></div>
+              <div class="meta-row"><span class="meta-label">รูปแบบ</span><span class="meta-value">กลุ่มเล็ก 3–5 คน</span></div>
+              <div class="meta-row"><span class="meta-label">ระยะเวลา</span><span class="meta-value">6 คาบ × 1.5 ชม.</span></div>
+            </div>
+            <a href="#contact" class="btn btn-card">สนใจคอร์สนี้ →</a>
+          </div>
+
+          <div class="course-card" data-aos>
+            <div class="tilt-glare"></div>
+            <div class="course-no">04</div>
+            <div class="course-icon">🔬</div>
+            <h3>เซลล์ &amp; ชีวโมเลกุล</h3>
+            <p>โครงสร้างเซลล์ เมแทบอลิซึม การสังเคราะห์โปรตีน ปูพื้นฐานก่อนขึ้นบทยากๆ</p>
+            <div class="course-meta">
+              <div class="meta-row"><span class="meta-label">ระดับ</span><span class="meta-value">ม.4</span></div>
+              <div class="meta-row"><span class="meta-label">รูปแบบ</span><span class="meta-value">ตัวต่อตัว</span></div>
+              <div class="meta-row"><span class="meta-label">ระยะเวลา</span><span class="meta-value">6 คาบ × 1.5 ชม.</span></div>
+            </div>
+            <a href="#contact" class="btn btn-card">สนใจคอร์สนี้ →</a>
+          </div>
+
+          <div class="course-card course-featured" data-aos data-aos-delay="80">
+            <div class="tilt-glare"></div>
+            <div class="featured-badge">⭐ แนะนำ</div>
+            <div class="course-no">05</div>
+            <div class="course-icon">🎯</div>
+            <h3>ติวเข้ม A-Level ชีวะ</h3>
+            <p>สรุปรวมทุกบท ทำโจทย์ข้อสอบเก่าย้อนหลัง จับเวลาจริง วิเคราะห์จุดผิดรายบุคคล</p>
+            <div class="course-meta">
+              <div class="meta-row"><span class="meta-label">ระดับ</span><span class="meta-value">ม.6</span></div>
+              <div class="meta-row"><span class="meta-label">รูปแบบ</span><span class="meta-value">กลุ่มเล็ก 3–5 คน</span></div>
+              <div class="meta-row"><span class="meta-label">ระยะเวลา</span><span class="meta-value">12 คาบ × 2 ชม.</span></div>
+            </div>
+            <a href="#contact" class="btn btn-card">สนใจคอร์สนี้ →</a>
+          </div>
+
+          <div class="course-card" data-aos data-aos-delay="160">
+            <div class="tilt-glare"></div>
+            <div class="course-no">06</div>
+            <div class="course-icon">📚</div>
+            <h3>คอร์สเดี่ยว รายบทตามสั่ง</h3>
+            <p>เลือกบทที่อ่อนเป็นรายบท เหมาะสำหรับติวก่อนสอบโรงเรียนหรือทบทวนเร่งด่วน</p>
+            <div class="course-meta">
+              <div class="meta-row"><span class="meta-label">ระดับ</span><span class="meta-value">ทุกระดับ</span></div>
+              <div class="meta-row"><span class="meta-label">รูปแบบ</span><span class="meta-value">ตัวต่อตัว</span></div>
+              <div class="meta-row"><span class="meta-label">ระยะเวลา</span><span class="meta-value">ตามตกลง</span></div>
+            </div>
+            <a href="#contact" class="btn btn-card">สนใจคอร์สนี้ →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== METHOD ===== -->
+    <section id="method" class="section">
+      <div class="wrap">
+        <div class="section-head" data-aos>
+          <div class="eyebrow">ขั้นตอนการเรียน</div>
+          <h2>ตั้งแต่นัดคุยครั้งแรก ถึงวันสอบจริง</h2>
+        </div>
+
+        <div class="method-timeline">
+          <div class="method-step" data-aos>
+            <div class="method-num">01</div>
+            <div class="method-connector"></div>
+            <div class="method-content">
+              <div class="method-icon">🔍</div>
+              <h4>ประเมินพื้นฐาน</h4>
+              <p>ทำแบบทดสอบสั้น 20 นาที เพื่อหาจุดแข็งจุดอ่อนก่อนวางแผนบทเรียน</p>
+            </div>
+          </div>
+          <div class="method-step" data-aos data-aos-delay="100">
+            <div class="method-num">02</div>
+            <div class="method-connector"></div>
+            <div class="method-content">
+              <div class="method-icon">📝</div>
+              <h4>วางแผนรายบุคคล</h4>
+              <p>จัดลำดับบทเรียนตามเป้าหมาย ไม่ว่าจะสอบโรงเรียนหรือสอบเข้ามหาวิทยาลัย</p>
+            </div>
+          </div>
+          <div class="method-step" data-aos data-aos-delay="200">
+            <div class="method-num">03</div>
+            <div class="method-connector"></div>
+            <div class="method-content">
+              <div class="method-icon">📖</div>
+              <h4>เรียนรายสัปดาห์</h4>
+              <p>ทุกคาบได้สรุป mind map และโจทย์ฝึกกลับไปทำก่อนคาบถัดไป</p>
+            </div>
+          </div>
+          <div class="method-step" data-aos data-aos-delay="300">
+            <div class="method-num">04</div>
+            <div class="method-content">
+              <div class="method-icon">🏆</div>
+              <h4>จำลองสอบจริง</h4>
+              <p>ก่อนสอบจริง 1 เดือน จับเวลาทำข้อสอบเก่า วิเคราะห์จุดที่ยังพลาดซ้ำ</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section id="testimonials" class="section section-alt">
+      <div class="wrap">
+        <div class="section-head" data-aos>
+          <div class="eyebrow">รีวิวจากนักเรียน</div>
+          <h2>เสียงจากคนที่เรียนจริง</h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <div class="testimonial-card" data-aos>
+            <div class="stars">★★★★★</div>
+            <p>"เมื่อก่อนท่องพันธุศาสตร์ไม่เข้าใจสักที พอเรียนกับครูแนนถึงเข้าใจว่าทำไมโจทย์ถึงถามแบบนั้น เกรดขึ้นจาก 2.5 เป็น 3.7 ภายใน 1 เทอม"</p>
+            <div class="reviewer">
+              <div class="reviewer-avatar">น</div>
+              <div>
+                <strong>น้องนิ่ม</strong>
+                <span>ม.5 โรงเรียนรัฐบาล · คอร์สพันธุศาสตร์</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card" data-aos data-aos-delay="100">
+            <div class="stars">★★★★★</div>
+            <p>"ชอบตรงที่ได้สรุปเป็นภาพทุกคาบ ทำให้จำได้นานกว่าท่องหนังสือเฉยๆ พอถึงช่วงสอบเข้าก็หยิบมาทบทวนได้เลย ไม่ต้องอ่านใหม่ทั้งหมด"</p>
+            <div class="reviewer">
+              <div class="reviewer-avatar">ก</div>
+              <div>
+                <strong>น้องกิ๊ฟ</strong>
+                <span>ม.6 เตรียมสอบ A-Level</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card" data-aos data-aos-delay="200">
+            <div class="stars">★★★★★</div>
+            <p>"ลูกเรียนกลุ่มเล็ก 3 คน บรรยากาศไม่กดดัน กล้าถามเยอะขึ้น ผลสอบกลางภาคดีขึ้นชัดเจน พ่อแม่สบายใจมากครับ"</p>
+            <div class="reviewer">
+              <div class="reviewer-avatar">ผ</div>
+              <div>
+                <strong>คุณพ่อน้องไอซ์</strong>
+                <span>ผู้ปกครอง · ม.4</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== RESOURCES ===== -->
+    <section id="resources" class="section">
+      <div class="wrap">
+        <div class="section-head" data-aos>
+          <div class="eyebrow">คลังความรู้ฟรี</div>
+          <h2>บทความและสรุปเนื้อหา</h2>
+        </div>
+
+        <div class="resources-grid">
+          <div class="resource-card" data-aos>
+            <div class="resource-cat genetics">พันธุศาสตร์</div>
+            <h4>เทคนิคทำโจทย์ Punnett Square ให้ไม่พลาด</h4>
+            <p>สรุปขั้นตอนและข้อผิดพลาดที่พบบ่อยเวลาทำโจทย์อัตราส่วนลูกผสม</p>
+            <a href="#" class="resource-link">อ่านต่อ →</a>
+          </div>
+          <div class="resource-card" data-aos data-aos-delay="80">
+            <div class="resource-cat physio">สรีรวิทยา</div>
+            <h4>เปรียบเทียบระบบประสาทซิมพาเทติกกับพาราซิมพาเทติก</h4>
+            <p>ตารางเทียบง่ายๆ ที่ช่วยแยกความสับสนสองระบบนี้ได้ในหน้าเดียว</p>
+            <a href="#" class="resource-link">อ่านต่อ →</a>
+          </div>
+          <div class="resource-card" data-aos data-aos-delay="160">
+            <div class="resource-cat ecology">นิเวศวิทยา</div>
+            <h4>อ่านกราฟพีระมิดประชากรให้ตอบถูกทุกข้อ</h4>
+            <p>วิธีอ่านและตีความกราฟที่ออกสอบซ้ำทุกปีในข้อสอบ A-Level</p>
+            <a href="#" class="resource-link">อ่านต่อ →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== QUIZ ===== -->
+    <section class="section quiz-section">
+      <!-- DNA video background -->
+      <video class="quiz-video-bg" autoplay loop muted playsinline>
+        <source src="dna-bg.mp4" type="video/mp4">
+      </video>
+      <div class="quiz-video-overlay"></div>
+      <div class="wrap">
+        <div class="quiz-box" data-aos>
+          <div class="quiz-left">
+            <div class="eyebrow eyebrow-light">ทดสอบตัวเอง</div>
+            <h2>ลองทำโจทย์ตัวอย่าง</h2>
+            <p>แบบทดสอบสั้นๆ ก่อนตัดสินใจว่าอยากเริ่มจากบทไหน</p>
+            <div class="quiz-progress">
+              <span id="quizScore">0</span> / <span id="quizTotal">3</span> คะแนน
+            </div>
+          </div>
+          <div class="quiz-right">
+            <div class="quiz-cards-wrap" id="quizContainer">
+
+              <!-- Q1 -->
+              <div class="q-slide active" data-q="1">
+                <div class="q-num">ข้อ 1 / 3</div>
+                <p class="q-text">ออร์แกเนลล์ใดทำหน้าที่สังเคราะห์แสงในเซลล์พืช?</p>
+                <div class="q-opts">
+                  <button class="q-opt" data-correct="false">ไมโทคอนเดรีย</button>
+                  <button class="q-opt" data-correct="true">คลอโรพลาสต์</button>
+                  <button class="q-opt" data-correct="false">กอลจิบอดี</button>
+                  <button class="q-opt" data-correct="false">ไรโบโซม</button>
+                </div>
+                <div class="q-feedback"></div>
+              </div>
+
+              <!-- Q2 -->
+              <div class="q-slide" data-q="2">
+                <div class="q-num">ข้อ 2 / 3</div>
+                <p class="q-text">ข้อใดคือหน้าที่หลักของไมโทคอนเดรีย?</p>
+                <div class="q-opts">
+                  <button class="q-opt" data-correct="false">สังเคราะห์โปรตีน</button>
+                  <button class="q-opt" data-correct="false">แบ่งเซลล์</button>
+                  <button class="q-opt" data-correct="true">ผลิต ATP (พลังงาน)</button>
+                  <button class="q-opt" data-correct="false">กำจัดของเสีย</button>
+                </div>
+                <div class="q-feedback"></div>
+              </div>
+
+              <!-- Q3 -->
+              <div class="q-slide" data-q="3">
+                <div class="q-num">ข้อ 3 / 3</div>
+                <p class="q-text">DNA ถูกจำลองในช่วงใดของวัฏจักรเซลล์?</p>
+                <div class="q-opts">
+                  <button class="q-opt" data-correct="false">G1 Phase</button>
+                  <button class="q-opt" data-correct="true">S Phase</button>
+                  <button class="q-opt" data-correct="false">G2 Phase</button>
+                  <button class="q-opt" data-correct="false">M Phase</button>
+                </div>
+                <div class="q-feedback"></div>
+              </div>
+
+              <!-- Result -->
+              <div class="q-slide q-result" data-q="result">
+                <div class="result-icon">🎉</div>
+                <h3 id="resultTitle">ผลของคุณ</h3>
+                <p id="resultDesc"></p>
+                <button class="btn btn-outline-light" id="quizReset">เริ่มใหม่อีกครั้ง</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section section-alt">
+      <div class="wrap contact-grid">
+        <div data-aos>
+          <div class="eyebrow">จองคอร์สเรียน</div>
+          <h2>เริ่มต้นด้วยคาบทดลอง<br><em>ฟรี 1 ชั่วโมง</em></h2>
+          <p style="color:#4A4636; margin-bottom:28px;">กรอกแบบฟอร์มด้านล่าง ครูแนนจะติดต่อกลับภายใน 24 ชั่วโมงเพื่อนัดวันเวลาที่สะดวก</p>
+
+          <form id="contactForm">
+            <div class="form-row">
+              <div class="field">
+                <label for="fname">ชื่อนักเรียน *</label>
+                <input type="text" id="fname" placeholder="ชื่อ-นามสกุล" required />
+              </div>
+              <div class="field">
+                <label for="grade">ระดับชั้น *</label>
+                <select id="grade" required>
+                  <option value="">เลือกระดับชั้น</option>
+                  <option>ม.4</option>
+                  <option>ม.5</option>
+                  <option>ม.6</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="course">สนใจคอร์สไหน *</label>
+              <select id="course" required>
+                <option value="">เลือกคอร์ส</option>
+                <option>พันธุศาสตร์ &amp; วิวัฒนาการ</option>
+                <option>สรีรวิทยาของมนุษย์</option>
+                <option>นิเวศวิทยา &amp; สิ่งแวดล้อม</option>
+                <option>เซลล์ &amp; ชีวโมเลกุล</option>
+                <option>ติวเข้ม A-Level ชีวะ</option>
+                <option>คอร์สเดี่ยวรายบท</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="contact_info">เบอร์โทร / LINE ID *</label>
+              <input type="text" id="contact_info" placeholder="0812345678 หรือ @lineid" required />
+            </div>
+            <div class="field">
+              <label for="message">ข้อความเพิ่มเติม</label>
+              <textarea id="message" placeholder="เล่าจุดที่อยากเก็บเพิ่ม หรือช่วงเวลาที่สะดวก"></textarea>
+            </div>
+            <button class="btn btn-primary btn-full" type="submit">
+              ส่งคำขอจองคาบทดลอง
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+            <div id="formSuccess" class="form-success" style="display:none">
+              ✅ ส่งเรียบร้อยแล้ว! จะติดต่อกลับภายใน 24 ชั่วโมง
+            </div>
+          </form>
+        </div>
+
+        <div class="contact-info-col" data-aos data-aos-delay="100">
+          <div class="contact-card">
+            <h4>ช่องทางติดต่อ</h4>
+            <div class="contact-items">
+              <div class="contact-item">
+                <div class="contact-ico line">L</div>
+                <div>
+                  <strong>LINE Official</strong>
+                  <span>@biology-tutor</span>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-ico phone">📞</div>
+                <div>
+                  <strong>โทรศัพท์</strong>
+                  <span>081-234-5678</span>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-ico email">✉</div>
+                <div>
+                  <strong>อีเมล</strong>
+                  <span>hello@biologytutor.th</span>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-ico loc">📍</div>
+                <div>
+                  <strong>สถานที่ออนไซต์</strong>
+                  <span>ศรีราชา, ชลบุรี (นัดล่วงหน้า)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="schedule-card">
+            <h4>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              เวลาสอน
+            </h4>
+            <div class="schedule-row">
+              <span>จันทร์ – ศุกร์</span>
+              <span>17:00 – 20:00</span>
+            </div>
+            <div class="schedule-row">
+              <span>เสาร์ – อาทิตย์</span>
+              <span>09:00 – 18:00</span>
+            </div>
+            <div class="schedule-note">รับสอนทั้งออนไซต์และออนไลน์ผ่าน Zoom</div>
+          </div>
+
+          <!-- Social proof mini -->
+          <div class="mini-proof">
+            <div class="proof-avatars">
+              <div class="pa">น</div>
+              <div class="pa">ก</div>
+              <div class="pa">ม</div>
+              <div class="pa">พ</div>
+            </div>
+            <span>เปิดรับนักเรียนใหม่แล้ว!</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PRICING ===== -->
+    <section id="pricing" class="section section-alt">
+      <div class="wrap">
+        <div class="section-head" data-aos>
+          <div class="eyebrow">ราคาคอร์สเรียน</div>
+          <h2>เลือกแพ็กเกจที่เหมาะกับคุณ</h2>
+          <p class="section-desc">ราคาชัดเจน ไม่มีค่าใช้จ่ายซ่อนเร้น ทดลองเรียนฟรี 1 คาบก่อนตัดสินใจ</p>
+        </div>
+
+        <!-- Toggle monthly / term -->
+        <div class="pricing-toggle-wrap" data-aos>
+          <div class="pricing-toggle" id="pricingToggle">
+            <button class="ptab active" data-freq="monthly">รายคาบ</button>
+            <button class="ptab" data-freq="term">แพ็กเกจเทอม
+              <span class="save-badge">ประหยัด 15%</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Cards -->
+        <div class="pricing-grid" data-aos>
+
+          <!-- Free trial -->
+          <div class="pricing-card">
+            <div class="pc-top">
+              <div class="pc-icon">🔬</div>
+              <h3 class="pc-name">ทดลองเรียน</h3>
+              <p class="pc-desc">สำหรับนักเรียนที่ยังไม่แน่ใจ</p>
+            </div>
+            <div class="pc-price-wrap">
+              <div class="pc-price" data-monthly="ฟรี" data-term="ฟรี">ฟรี</div>
+              <div class="pc-period">1 คาบ · 1 ชั่วโมง</div>
+            </div>
+            <ul class="pc-features">
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>ประเมินพื้นฐานฟรี</li>
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>เรียน 1 คาบเต็ม</li>
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>ได้สรุป mind map</li>
+              <li class="pc-feat-muted"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>ไม่รวมโจทย์ฝึก</li>
+              <li class="pc-feat-muted"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>ไม่รวม LINE Group</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline pc-btn">จองคาบทดลอง</a>
+          </div>
+
+          <!-- Tutoring 1:1 -->
+          <div class="pricing-card pricing-popular">
+            <div class="pricing-popular-badge">🔥 นิยมสุด</div>
+            <div class="pc-top">
+              <div class="pc-icon">🧬</div>
+              <h3 class="pc-name">ตัวต่อตัว</h3>
+              <p class="pc-desc">เหมาะสำหรับนักเรียนที่ต้องการโฟกัส</p>
+            </div>
+            <div class="pc-price-wrap">
+              <div class="pc-price" data-monthly="600" data-term="510">
+                <span class="pc-currency">฿</span><span class="pc-num">600</span>
+              </div>
+              <div class="pc-period">ต่อคาบ (1.5 ชม.)</div>
+            </div>
+            <ul class="pc-features">
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>วางแผนบทเรียนรายบุคคล</li>
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Mind map สดทุกคาบ</li>
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>โจทย์ฝึก + เฉลยทุกคาบ</li>
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>LINE Group ตลอด 24 ชม.</li>
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>เลื่อนคาบได้ไม่จำกัด</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary pc-btn">เริ่มเรียนเลย</a>
+          </div>
+
+          <!-- Small group -->
+          <div class="pricing-card pricing-highlighted">
+            <div class="pc-top">
+              <div class="pc-icon">👥</div>
+              <h3 class="pc-name">กลุ่มเล็ก</h3>
+              <p class="pc-desc">2–5 คน บรรยากาศดี ราคาคุ้มกว่า</p>
+            </div>
+            <div class="pc-price-wrap">
+              <div class="pc-price" data-monthly="380" data-term="320">
+                <span class="pc-currency">฿</span><span class="pc-num">380</span>
+              </div>
+              <div class="pc-period">ต่อคน / คาบ (1.5 ชม.)</div>
+            </div>
+            <ul class="pc-features">
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>บรรยากาศแข่งขันเบาๆ</li>
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Mind map + เอกสารสรุป</li>
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>โจทย์ฝึก + เฉลยทุกคาบ</li>
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>LINE Group กลุ่ม</li>
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>รับสูงสุด 5 คน</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline-dark pc-btn">สนใจกลุ่มเล็ก</a>
+          </div>
+
+          <!-- A-Level Intensive -->
+          <div class="pricing-card">
+            <div class="pc-top">
+              <div class="pc-icon">🎯</div>
+              <h3 class="pc-name">A-Level Package</h3>
+              <p class="pc-desc">ติวเข้มก่อนสอบ ม.6</p>
+            </div>
+            <div class="pc-price-wrap">
+              <div class="pc-price" data-monthly="8500" data-term="7200">
+                <span class="pc-currency">฿</span><span class="pc-num">8,500</span>
+              </div>
+              <div class="pc-period">ต่อแพ็กเกจ (12 คาบ × 2 ชม.)</div>
+            </div>
+            <ul class="pc-features">
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>สรุปรวมทุกบทในหลักสูตร</li>
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>ข้อสอบเก่าย้อนหลัง 5 ปี</li>
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Mock exam จับเวลาจริง</li>
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>วิเคราะห์จุดผิดรายบุคคล</li>
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>LINE Group ตลอดแพ็กเกจ</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline pc-btn">ติดต่อสอบถาม</a>
+          </div>
+
+        </div><!-- /pricing-grid -->
+
+        <p class="pricing-note" data-aos>* ราคาข้างต้นเป็นราคาตัวอย่าง กรุณาติดต่อสอบถามราคาจริงและโปรโมชั่นปัจจุบัน</p>
+
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section id="faq" class="section">
+      <div class="wrap">
+        <div class="section-head" data-aos>
+          <div class="eyebrow">คำถามที่พบบ่อย</div>
+          <h2>ยังสงสัยอยู่ไหม?</h2>
+        </div>
+        <div class="faq-list" data-aos>
+          <div class="faq-item">
+            <button class="faq-q">ค่าเรียนคิดยังไง?<span class="faq-icon">+</span></button>
+            <div class="faq-a"><p>ราคาคิดตามรูปแบบเรียน (ตัวต่อตัว/กลุ่มเล็ก) และจำนวนคาบ ทักไลน์เพื่อขอใบราคาแบบละเอียดได้เลย ไม่มีค่าใช้จ่ายแอบแฝง</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">เรียนออนไลน์ได้คุณภาพเท่าออนไซต์ไหม?<span class="faq-icon">+</span></button>
+            <div class="faq-a"><p>เรียนผ่าน Zoom พร้อมกระดานวาดสดและไฟล์สรุปส่งให้หลังคาบทุกครั้ง คุณภาพเนื้อหาเท่ากับเรียนออนไซต์ทุกอย่าง</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">ถ้าติดธุระ ขอเลื่อนคาบได้ไหม?<span class="faq-icon">+</span></button>
+            <div class="faq-a"><p>แจ้งล่วงหน้าอย่างน้อย 24 ชั่วโมง สามารถเลื่อนไปคาบถัดไปได้โดยไม่เสียค่าใช้จ่ายเพิ่ม</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">ไม่มีพื้นฐานเลย เริ่มเรียนได้ไหม?<span class="faq-icon">+</span></button>
+            <div class="faq-a"><p>ได้เลย! จะเริ่มจากการประเมินพื้นฐานก่อน แล้ววางแผนปูพื้นฐานให้ทันเพื่อนในห้องก่อนขึ้นเนื้อหาสอบ ไม่ต้องกังวล</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">สอนกลุ่มเล็กมีกี่คน?<span class="faq-icon">+</span></button>
+            <div class="faq-a"><p>กลุ่มเล็กรับ 2–5 คน ขึ้นอยู่กับคอร์ส เพื่อให้แน่ใจว่าทุกคนได้รับความสนใจเพียงพอ และบรรยากาศยังคงเป็นกันเอง</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">มีสรุปหรือเอกสารให้หลังเรียนไหม?<span class="faq-icon">+</span></button>
+            <div class="faq-a"><p>มีทุกคาบ ทั้ง mind map ที่วาดสดในคาบ ไฟล์ PDF สรุปเนื้อหา และโจทย์ฝึกพร้อมเฉลย ส่งผ่านกลุ่มไลน์หลังคาบเสมอ</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA BAND ===== -->
+    <section class="cta-band">
+      <div class="wrap cta-inner" data-aos>
+        <div>
+          <h2>พร้อมเริ่มเรียนแล้วใช่ไหม?</h2>
+          <p>จองคาบทดลองฟรี 1 ชั่วโมง ไม่มีข้อผูกมัด</p>
+        </div>
+        <a href="#contact" class="btn btn-light btn-lg">จองคาบทดลองเลย</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <span class="brand-seal-sm">🧬</span>
+        <span>ห้องเรียนชีวะ</span>
+      </div>
+      <div class="footer-links">
+        <a href="#about">ผู้สอน</a>
+        <a href="#courses">คอร์สเรียน</a>
+        <a href="#contact">ติดต่อ</a>
+      </div>
+      <div class="footer-copy">© 2026 ห้องเรียนชีวะ · ศรีราชา, ชลบุรี</div>
+    </div>
+  </footer>
+
+  <!-- back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="กลับด้านบน">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
